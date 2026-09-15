@@ -1,0 +1,142 @@
+.testimonials {
+    padding: 80px 0;
+}
+
+.testimonials-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column; /* Примусово ставимо синю карту і навігацію у вертикальну колонку */
+    align-items: center;    /* Центруємо навігацію чітко під картою */
+}
+
+/* Велика синя картка з градієнтом */
+.testimonial-card {
+    background: linear-gradient(208.18deg, #67C3F3 9.05%, #5A98F2 76.74%);
+    border-radius: 24px;
+    padding: 60px 80px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+
+.testimonial-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.testimonial-line {
+    width: 56px;
+    height: 2px;
+    background-color: #FFFFFF;
+    margin: 0 auto 50px auto;
+}
+
+/* Контент всередині картки (аватар + текст у ряд) */
+.testimonial-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Автор відгуку */
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-width: 300px;
+}
+
+.author-avatar {
+    width: 140px;
+    height: 140px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 5px solid #FFFFFF;
+}
+
+.author-avatar img {
+    width: 130%;
+    height: 200%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(2);
+}
+
+.author-name {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.author-role {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* Текст відгуку */
+.testimonial-text {
+    font-weight: 100;
+    font-size: 18px;
+    line-height: 1.6;
+    opacity: 0.9;
+    max-width: 450px;
+}
+
+.testimonial-card {
+    position: relative;
+    background: linear-gradient(208.18deg, #67C3F3 9.05%, #5A98F2 76.74%);
+    border-radius: 24px;
+    padding: 60px 80px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+
+.testimonial-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.nav-arrow {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+
+.nav-arrow.prev-arrow svg,
+.prev-arrow svg {
+    transform: rotate(180deg);
+}
+
+.nav-arrow:hover {
+    transform: scale(1.2);
+}
+
+.nav-dots {
+    display: flex;
+    gap: 15px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #C4C4C4;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #5A98F2;
+}

@@ -1,0 +1,26 @@
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./articles.css');
+@import url('./testimonials.css');
+@import url('./footer.css');
+
+@font-face {
+    font-family: 'Revolin';
+    src: url('../fonts/Revolin-Regular.woff2') format('woff2'),
+         url('../fonts/Revolin-Regular.woff') format('woff');
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Revolin', sans-serif;
+    font-size: 16px;
+    color: #000000;
+    width: 100%;
+    overflow-x: hidden;
+}
