@@ -5,10 +5,16 @@
 @import url('./footer.css');
 
 @font-face {
-    font-family: 'Revolin';
+    font-family: sans-serif;
     src: url('../fonts/Revolin-Regular.woff2') format('woff2'),
          url('../fonts/Revolin-Regular.woff') format('woff');
     font-style: normal;
+}
+
+/* Основний спосіб запобігти горизонтальному скролу */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
 }
 
 * {
@@ -18,7 +24,7 @@
 }
 
 body {
-    font-family: 'Revolin', sans-serif;
+    font-family: sans-serif;
     font-size: 16px;
     color: #000000;
     width: 100%;

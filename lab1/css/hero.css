@@ -1,5 +1,5 @@
 .hero {
-    padding-top: 120px;
+    padding-top: 100px;
     position: relative;
 }
 
@@ -22,7 +22,7 @@
 }
 
 .hero-title {
-    font-size: 48px;
+    font-size: 56px;
     font-weight: 700;
     color: #000000;
     line-height: 1.2;
@@ -55,6 +55,10 @@
     text-decoration: none;
     border-radius: 55px;
     transition: all 0.3s ease;
+}
+
+.btn-arrow {
+    margin-left: 10px;
 }
 
 .hero-btn:hover {
