@@ -1,0 +1,101 @@
+.item-loading-container {
+  min-height: 60vh;
+  align-items: center;
+}
+
+.item-error-container {
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 50vh;
+}
+
+.alert-error.item-error-banner {
+  width: 100%;
+  max-width: 520px;
+}
+
+.item-not-found-container {
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50vh;
+}
+
+.item-not-found-title {
+  margin: 10px;
+  color: #dedede;
+}
+
+.item-main-container {
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 15vh;
+}
+
+.item-detail-box {
+  position: relative;
+}
+
+.item-back-btn {
+  position: absolute;
+  top: 10px;
+  left: -100px;
+  background: transparent;
+  border: 0 solid #444;
+  color: #bd2e2e;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  z-index: 10;
+}
+
+.item-img-large {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.item-interface-label {
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.item-badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.item-title {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.item-description {
+  color: #e0e0e0;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.item-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card-price.item-total-price {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.item-actions {
+  display: flex;
+  gap: 12px;
+}

@@ -1,0 +1,64 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-badge {
+  background-color: #069ca1;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-auth-slot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 12px;
+  border-left: 1px solid #333;
+}
+
+.nav-auth-slot--guest {
+  border-left: none;
+  padding-left: 0;
+}
+
+.nav-user-email {
+  color: #9fd9dc;
+  font-size: 13px;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-signout-btn {
+  border: 1px solid #444;
+  color: #f0f0f0;
+}
+
+.nav-signout-btn:hover {
+  background-color: #bd2e2e;
+  border-color: #bd2e2e;
+  color: #ffffff;
+}

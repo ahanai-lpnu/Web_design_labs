@@ -1,0 +1,26 @@
+.footer {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.footer-brand-block {
+  text-align: center;
+}
+
+.footer-tagline {
+  color: #888;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.footer-divider {
+  border-color: #2d2d2d;
+  margin: 15px 0;
+}
+
+.footer-legal {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 10px;
+}
