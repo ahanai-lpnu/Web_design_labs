@@ -1,0 +1,134 @@
+.footer {
+    background: linear-gradient(208.18deg, #67C3F3 9.05%, #5A98F2 76.74%);
+    color: #FFFFFF;
+    padding: 100px 0 60px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-brand {
+    max-width: 380px;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-logo .logo-icon {
+    width: 40px;
+    height: 40px;
+    background: #FFFFFF;
+    color: #5A98F2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.footer-logo .logo-text {
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.footer-heading {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    display: inline-block;
+    transition: opacity 0.25s ease;
+}
+
+.footer-heading:hover {
+    opacity: 0.8;
+}
+
+.footer-dots {
+    position: absolute;
+    left: -200px;
+    bottom: -40px;
+    z-index: 1;
+    width: 120px;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.footer-dots img {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 880px) {
+    .footer {
+        padding: 70px 0 40px 0;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 36px 20px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 520px) {
+    .footer {
+        padding: 50px 0 30px 0;
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    .footer-dots {
+        left: -20px;
+        bottom: -20px;
+        width: 80px;
+    }
+}

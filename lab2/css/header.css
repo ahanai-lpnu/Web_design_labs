@@ -1,0 +1,207 @@
+header {
+    margin: 48px 0;
+    padding-left: 48px;
+    padding-right: 48px;
+    width: 100%;
+    background: #FFFFFF;
+    position: relative;
+    z-index: 100;
+}
+
+.header-container {
+    padding-left: 48px;
+    padding-right: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.nav {
+    order: 1;
+}
+
+.nav-list {
+    display: flex; 
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #1F1534;
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.5;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    display: inline-block;
+}
+
+.nav-link:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    font-weight: 700;
+    opacity: 1;
+}
+
+.logo {
+    order: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-text {
+    display: flex;
+    font-family: 'Revolin', sans-serif;
+    font-size: 24px;
+    color: #233348;
+    padding-top: 5px;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.burger-checkbox {
+    display: none;
+}
+
+.burger-btn {
+    display: none;
+    order: 0;
+    width: 30px;
+    height: 21px;
+    position: relative;
+    cursor: pointer;
+    z-index: 105;
+}
+
+.burger-btn span {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #233148;
+    border-radius: 3px;
+    transition: all 0.3s cubic-bezier(1,-0.15,.25,1.22);
+}
+
+.burger-btn span:nth-child(1) {
+    top: 0;
+}
+.burger-btn span:nth-child(2) {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.burger-btn span:nth-child(3) {
+    bottom: 0;
+}
+
+@media (max-width: 992px) {
+    .header-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+    
+    .nav-list {
+        gap: 24px;
+    }
+}
+@media (max-width: 768px) {
+    header {
+        padding: 16px 0;
+        margin: 0;
+    }
+
+    .burger-btn {
+        display: block;
+        order: 1;
+    }
+
+    .logo {
+        order: 2;
+        margin: 0 auto;
+        padding-right: 40px;
+        z-index: 106;
+    }
+
+    .nav {
+        order: 3;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #FFFFFF;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        border-radius: 0 0 16px 16px;
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: max-height 0.35s ease, opacity 0.3s ease, transform 0.3s ease, padding 0.3s ease;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 24px;
+        gap: 20px;
+    }
+
+    .header-container:has(.burger-checkbox:checked) .nav,
+    .burger-checkbox:checked ~ .nav {
+        max-height: 320px;
+        opacity: 1;
+        transform: translateY(0);
+        padding: 20px 0;
+    }
+
+    .burger-checkbox:checked + .burger-btn span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .burger-checkbox:checked + .burger-btn span:nth-child(2) {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+
+    .burger-checkbox:checked + .burger-btn span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 280px) {
+    .nav-list {
+        gap: 14px;
+    }
+
+    .logo {
+        order: 2;
+        margin: 0 auto;
+    }
+    
+    .logo-text {
+        display: flex;
+        font-family: 'Revolin', sans-serif;
+        font-size: 20px;
+        color: #233348;
+        padding-top: 5px;
+    }
+
+    .logo-img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        z-index: 105;
+    }
+}

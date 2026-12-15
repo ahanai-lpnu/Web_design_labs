@@ -1,0 +1,136 @@
+.hero {
+    padding-top: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-title {
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-line {
+    width: 56px;
+    height: 2px;
+    background-color: #000000;
+    margin-bottom: 25px;
+}
+
+.hero-desc {
+    font-size: clamp(15px, 2vw, 18px);
+    color: #7D7987;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 38px;
+    border: 1.5px solid #458FF6;
+    color: #458FF6;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 55px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-arrow {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #458FF6;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(69, 143, 246, 0.3);
+}
+
+.hero-btn:hover .btn-arrow {
+    transform: translateY(2px);
+}
+
+.hero-btn:hover svg path {
+    stroke: #ffffff;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image > img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.hero-dots {
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-dots img {
+    width: 100px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 40px;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 50px;
+        padding: 20px 0 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-line {
+        margin: 0 auto 25px;
+    }
+
+    .hero-dots {
+        right: 10px;
+        bottom: -15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}
