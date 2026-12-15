@@ -26,8 +26,5 @@ Example website (Live coding):
 https://github.com/NazarGorokhivskiy/LandingForLiveCoding
 LIVE CODING link (YouTube video)
 https://youtu.be/-X-XTeDaCmo
-Alternative links to the template
-1 https://www.figma.com/file/CKE7rSZvwWAckhsFpQLfZW/LabWork1-V1
-
-
-Translated with DeepL.com (free version)
+Alternative links to the template for my var of work
+5 https://www.figma.com/file/bW1PzYlXgABwctUobkRAyA/LabWork1-V5
