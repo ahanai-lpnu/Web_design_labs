@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Devices</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="brand">My Devices</span>
+      <button class="nav-btn active" id="tab-view-btn">My Devices</button>
+      <button class="nav-btn" id="tab-create-btn">Create Device</button>
+    </div>
+    <div class="nav-right" id="nav-search-bar">
+      <input type="text" id="search-input" placeholder="Type something...">
+      <button id="search-btn" class="btn btn-search">Search</button>
+      <button id="clear-btn" class="btn btn-clear">Clear</button>
+    </div>
+  </header>
+
+  <main class="container" id="view-page">
+    <aside class="sidebar">
+      <h3>Manage devices</h3>
+      
+      <div class="control-group">
+        <label for="sort-select">Sort items by:</label>
+        <select id="sort-select" class="form-control-select">
+          <option value="default">Default</option>
+          <option value="alphabetical">Name (A – Z)</option>
+          <option value="type">Device Type (A – Z)</option>
+          <option value="price-asc">Price (Low to High)</option>
+          <option value="price-desc">Price (High to Low)</option>
+        </select>
+      </div>
+
+      <hr>
+
+      <div class="control-group">
+        <label>Count total price:</label>
+        <button id="count-btn" class="btn btn-primary">Count</button>
+      </div>
+      <div class="total-display">
+        <span>Total price:</span>
+        <strong id="total-price">$0</strong>
+      </div>
+    </aside>
+
+    <section class="cards-grid" id="cards-container">
+    </section>
+  </main>
+
+  <main class="container-center hidden" id="create-page">
+    <div class="form-wrapper">
+      <h2>Create device</h2>
+      <form id="create-device-form" novalidate>
+        <div class="form-group">
+          <label for="device-title">Title</label>
+          <input type="text" id="device-title" placeholder="e.g. ESP32 Sensor Hub" required minlength="2" maxlength="40">
+        </div>
+
+        <div class="form-group">
+          <label for="device-description">Description</label>
+          <textarea id="device-description" rows="4" placeholder="Brief technical specifications..." required minlength="5" maxlength="250"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="device-price">Price ($)</label>
+          <input type="number" id="device-price" min="0.01" max="99999" step="0.01" placeholder="5.00" required>
+        </div>
+
+        <div class="form-group">
+          <label for="device-type">Device Type</label>
+          <select id="device-type" required>
+            <option value="" disabled selected>Select Type</option>
+            <option value="Controller">Controller</option>
+            <option value="Computer">Computer</option>
+            <option value="Sensor">Sensor</option>
+            <option value="Actuator">Actuator</option>
+            <option value="Network">Network</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-submit">Submit</button>
+      </form>
+    </div>
+  </main>
+
+  <main class="container-center hidden" id="edit-page">
+    <div class="form-wrapper">
+      <h2>Edit device</h2>
+      <form id="edit-device-form" novalidate>
+        <input type="hidden" id="edit-device-id">
+
+        <div class="form-group">
+          <label for="edit-device-title">Title</label>
+          <input type="text" id="edit-device-title" required minlength="2" maxlength="40">
+        </div>
+
+        <div class="form-group">
+          <label for="edit-device-description">Description</label>
+          <textarea id="edit-device-description" rows="4" required minlength="5" maxlength="250"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-device-price">Price ($)</label>
+          <input type="number" id="edit-device-price" min="0.01" max="99999" step="0.01" required>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-device-type">Device Type</label>
+          <select id="edit-device-type" required>
+            <option value="Controller">Controller</option>
+            <option value="Computer">Computer</option>
+            <option value="Sensor">Sensor</option>
+            <option value="Actuator">Actuator</option>
+            <option value="Network">Network</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 10px; margin-top: 8px;">Edit</button>
+      </form>
+    </div>
+  </main>
+
+  <div id="metro-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Validation Warning</h3>
+        <button id="modal-close-icon" class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-message">Oh snap! Change a few things up and try submitting again.</p>
+      </div>
+      <div class="modal-footer">
+        <button id="modal-ok-btn" class="btn btn-primary">Dismiss</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
