@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Devices — View Page</title>
+  <link rel="stylesheet" href="lab3_styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="brand">My Devices</span>
+      <button class="nav-btn active" id="tab-view-btn">My Devices</button>
+    </div>
+    <div class="nav-right" id="nav-search-bar">
+      <input type="text" id="search-input" placeholder="Type something...">
+      <button id="search-btn" class="btn btn-search">Search</button>
+      <button id="clear-btn" class="btn btn-clear">Clear</button>
+    </div>
+  </header>
+
+  <main class="container" id="view-page">
+    <aside class="sidebar">
+      <h3>Manage devices</h3>
+
+      <div class="control-group">
+        <label for="sort-select">Sort items by:</label>
+        <select id="sort-select" class="form-control-select">
+          <option value="default">Default</option>
+          <option value="alphabetical">Name (A – Z)</option>
+          <option value="type">Device Type (A – Z)</option>
+          <option value="price-asc">Price (Low to High)</option>
+          <option value="price-desc">Price (High to Low)</option>
+        </select>
+      </div>
+
+      <hr>
+
+      <div class="control-group">
+        <label>Count total price:</label>
+        <button id="count-btn" class="btn btn-primary">Count</button>
+      </div>
+      <div class="total-display">
+        <span>Total price:</span>
+        <strong id="total-price">$0</strong>
+      </div>
+    </aside>
+
+    <section class="cards-grid" id="cards-container">
+    </section>
+  </main>
+
+  <script src="lab3_app.js"></script>
+</body>
+</html>
