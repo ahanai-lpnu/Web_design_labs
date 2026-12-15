@@ -1,0 +1,29 @@
+.field-error-text {
+  display: block;
+  color: #e05252;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.form-error-summary {
+  background-color: rgba(189, 46, 46, 0.14);
+  border: 1px solid #bd2e2e;
+  border-radius: 4px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  color: #f2b8b8;
+}
+
+.form-error-summary__title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #ff7b7b;
+  font-weight: 600;
+}
+
+.form-error-summary__list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.6;
+}
