@@ -1,0 +1,43 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-badge {
+  background-color: #069ca1;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-auth-slot {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  border-left: 1px solid #333;
+}
+
+.nav-auth-placeholder {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

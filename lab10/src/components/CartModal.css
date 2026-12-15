@@ -1,0 +1,88 @@
+.cart-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.cart-modal-box {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background-color: #1e1e1e;
+  border: 1px solid #069ca1;
+  border-radius: 4px;
+  padding: 28px 24px 24px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+.cart-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.cart-modal-close:hover {
+  color: #fff;
+}
+
+.cart-modal-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 2px solid #069ca1;
+  color: #069ca1;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-modal-title {
+  margin: 0 0 14px;
+  color: #069ca1;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.cart-modal-details {
+  background: #252525;
+  border: 1px solid #2d2d2d;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+.cart-modal-item-name {
+  margin: 0 0 6px;
+  color: #e0e0e0;
+  font-size: 16px;
+}
+
+.cart-modal-item-meta {
+  margin: 0 0 8px;
+  color: #999;
+  font-size: 13px;
+}
+
+.cart-modal-price {
+  margin: 0;
+  font-size: 18px;
+}
+
+.cart-modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
