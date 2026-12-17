@@ -1,0 +1,17 @@
+#search-input.catalog-search-input {
+  width: 100%;
+  min-width: unset;
+  margin-top: 6px;
+}
+
+.alert-error.catalog-error-banner {
+  grid-column: 1 / -1;
+  align-self: start;
+  margin-top: 0;
+}
+
+.catalog-empty-message {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #888;
+}

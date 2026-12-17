@@ -1,0 +1,33 @@
+import React, { createContext, useContext, useState, useEffect } from "react";
+import { fetchDevices } from "../api/deviceApi";
+
+const DeviceContext = createContext();
+
+export const DeviceProvider = ({ children }) => {
+  const [devices, setDevices] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const loadInitialDevices = async () => {
+      setLoading(true);
+      try {
+        const data = await fetchDevices();
+        setDevices(data);
+      } catch (error) {
+        console.error("Failed to fetch devices:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadInitialDevices();
+  }, []);
+
+  return (
+    <DeviceContext.Provider value={{ devices, setDevices, loading }}>
+      {children}
+    </DeviceContext.Provider>
+  );
+};
+
+export const useDevices = () => useContext(DeviceContext);
